@@ -1,0 +1,676 @@
+Unity Editor version:    6000.4.10f1 (feeafc12a938)
+Branch:                  6000.4/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.5.1 (Build 25F80)
+Darwin version:          25.5.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        8192 MB
+Date:                    2026-08-17T08:03:42Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lakshyamehar" at "2026-08-17T08:03:42.810542Z"
+[Licensing::Client] Code 1 while verifying Licensing Client signature (process Id: 11786, path: "/Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/Helpers/UnityLicensingClient.app/Contents/MacOS/Unity.Licensing.Client")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              6ab72effc1814ad0bbea300fa108b0c6
+  Correlation Id:          43edb3a186c3c590f3a2c67e06cf3eb3
+  External correlation Id: 8033281419973873902
+  Machine Id:              loLel25V0i/Z+c7Rc3WbRfbmtBU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-lakshyamehar" (connect: 0.00s, validation: 0.01s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-lakshyamehar-notifications" at "2026-08-17T08:03:42.887636Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+/Users/lakshyamehar/Documents/Projects/tank game/3D-Tanks-Game-Unity-master
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+62455
+-licensingIpc
+LicenseClient-lakshyamehar
+-force-metal
+-job-worker-count
+3
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name AssetImport
+Successfully changed project path to: /Users/lakshyamehar/Documents/Projects/tank game/3D-Tanks-Game-Unity-master
+/Users/lakshyamehar/Documents/Projects/tank game/3D-Tanks-Game-Unity-master
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [8488459904]  Target information:
+
+Player connection [8488459904]  * "[IP] 10.61.4.212 [Port] 0 [Flags] 2 [Guid] 2382018805 [EditorId] 2382018805 [Version] 1048832 [Id] OSXEditor(0,llIII.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8488459904] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8488459904] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.77 ms, found 2 plugins.
+Initialize engine version: 6000.4.10f1 (feeafc12a938)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/lakshyamehar/Documents/Projects/tank game/3D-Tanks-Game-Unity-master/Assets
+Forcing GfxDevice: Metal
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+ preferred device: Apple M1 (high power)
+Metal devices available: 1
+0: Apple M1 (high power)
+Using device Apple M1 (high power)
+Initializing Metal device caps: Apple M1
+Mac GPU Family: 2
+Apple GPU Family: 7
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56775
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.4.10f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.001271 seconds.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.293 seconds
+Domain Reload Profiling: 691ms
+	BeginReloadAssembly (111ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (44ms)
+	LoadAllAssembliesAndSetupDomain (190ms)
+		LoadAssemblies (108ms)
+		AnalyzeDomain (180ms)
+			TypeCache.Refresh (178ms)
+				TypeCache.ScanAssembly (163ms)
+	FinalizeReload (295ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (29ms)
+			BeforeProcessingInitializeOnLoad (52ms)
+			ProcessInitializeOnLoadAttributes (98ms)
+			ProcessInitializeOnLoadMethodAttributes (66ms)
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469931823255-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.479 seconds
+Domain Reload Profiling: 931ms
+	BeginReloadAssembly (104ms)
+		DisableScriptedObjects (3ms)
+		CreateAndSetChildDomain (17ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (268ms)
+		LoadAssemblies (196ms)
+		AnalyzeDomain (114ms)
+			TypeCache.Refresh (95ms)
+				TypeCache.ScanAssembly (70ms)
+			BuildScriptInfoCaches (14ms)
+	FinalizeReload (479ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (60ms)
+			ProcessInitializeOnLoadAttributes (304ms)
+			ProcessInitializeOnLoadMethodAttributes (27ms)
+Launching external process: /Applications/Unity/Hub/Editor/6000.4.10f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.13 seconds
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 2068 unused Assets / (1.3 MB). Loaded Objects now: 2657.
+Memory consumption went from 88.1 MB to 86.8 MB.
+Total: 6.738625 ms (FindLiveObjects: 0.365250 ms CreateObjectMapping: 0.224500 ms MarkObjects: 4.868583 ms  DeleteObjects: 1.063459 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 2766397.073661 seconds.
+  path: Assets/AudioClips/TankExplosion.wav
+  importAddress: Guid(5c27182a28a7eb942a362e6d198fe0e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AudioClips/TankExplosion.wav using Guid(5c27182a28a7eb942a362e6d198fe0e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'be57d5153158e7985c82def19cce2d62') in 0.063054125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95bd89504a97611423cbbc703ed7f479 DependenciesID=8cb7537f07686af07bf7cbcf82b310ac StaticDependenciesID=745ba5184e28c4ed2d66be5e7b37c028 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/Prefabs/PumpJack.prefab
+  importAddress: Guid(0eba80400f16aca4b9dd3354bd2ab01b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/PumpJack.prefab using Guid(0eba80400f16aca4b9dd3354bd2ab01b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '45bb6eb074d5868717144fa66d399ee0') in 0.033651 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=165af39b970092c5e477a7a14964cc9a DependenciesID=6ce6f0132f08c283e2fdff75d650b9fd StaticDependenciesID=9248de98273f9d37dcd394eafb80cb9e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Editor/MoveSceneViewCamera.cs
+  importAddress: Guid(1ac54707d3a75084eb41ad5c4c3a43b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Editor/MoveSceneViewCamera.cs using Guid(1ac54707d3a75084eb41ad5c4c3a43b5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9260c6f370cf37d1578d8198ab814903') in 0.0021915 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=11d660175d75ad7f3249acaeb7402aed DependenciesID=06b3fbe8a869aa739e8928eaf66515f9 StaticDependenciesID=3bec85585fc1e09ce1a01e6d91c33a4d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000332 seconds.
+  path: Assets/Models/Ruins01.fbx
+  importAddress: Guid(8c99ccdf18f6a404f84ffd08488298d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Ruins01.fbx using Guid(8c99ccdf18f6a404f84ffd08488298d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9239ff89c9e74e1771aa2b07e859b1cb') in 0.050412625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7bd5fbc42eaad9b69f91ebae486c4d35 DependenciesID=3de1248e553ce16ff1d0c6143caf1d6a StaticDependenciesID=5a70307418c1a36464ae5eef46a69cd6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001585 seconds.
+  path: Assets/Materials/Green.mat
+  importAddress: Guid(c39933e60e73205419d1f79a2af1fdac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/Green.mat using Guid(c39933e60e73205419d1f79a2af1fdac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '456a3ba02c155fc699c5c2410e9981d1') in 0.006568917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d6a1d4c9c45cb06e8f8c2a76b8732c5 DependenciesID=a8fd69548a3f87ea4e41c1f26043bc73 StaticDependenciesID=4db8bf3e8030f4ff3a247df9914c89ed 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000208 seconds.
+  path: Assets/_Completed-Assets/Prefabs/CompleteLevelArt.prefab
+  importAddress: Guid(312c52d27be2d2d42acea3ccebc4694b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Completed-Assets/Prefabs/CompleteLevelArt.prefab using Guid(312c52d27be2d2d42acea3ccebc4694b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4e43562c9ec6a108212a3cdf7e5b1546') in 0.047655291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=502a4a164cf41bdc7f0f06f005f121ed DependenciesID=b258bddf6481461c8defa59a656c5bee StaticDependenciesID=ff8f5b44647bde9e4e5cb3adb3d5c8df 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 665
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Models/BustedTank.fbx
+  importAddress: Guid(8c6d26fe262194242becdec17209d306) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/BustedTank.fbx using Guid(8c6d26fe262194242becdec17209d306) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a00a8a0b98374e1248955ef6cb85f434') in 0.007426041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1d7d5394d496f2447b668b127aea217 DependenciesID=9ecca1947dcf61f3aa7942871db346ab StaticDependenciesID=b82e4fe330d43b6af4b05e60c4d321ac 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/AudioMixers/MainMix.mixer
+  importAddress: Guid(aa9b9df477a249643a0c3623bed00b5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AudioMixers/MainMix.mixer using Guid(aa9b9df477a249643a0c3623bed00b5a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c5bdd37ab5b30302ad742a46b2b9223b') in 0.010428458 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1fbef5d00b44be5787d84eef67d207a7 DependenciesID=87fef8dbd58de7fbe1659da9164ec0bb StaticDependenciesID=907550e1ad60c6f913cf040328e59c78 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/Models/Helipad.fbx
+  importAddress: Guid(614b6b69c0bbcd945bb2f83eb02a3436) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Helipad.fbx using Guid(614b6b69c0bbcd945bb2f83eb02a3436) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ad8cdcd5f3d5cc8b7308f388a325c75b') in 0.006781375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=597edfa9c3bed771143a97a95723a6ee DependenciesID=cba274df60de43ce16a06e885501fd64 StaticDependenciesID=7e18cec1e1c418a0007c6039956b7aeb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Models/Cliff.fbx
+  importAddress: Guid(12783825d19a606449c1d81b822fb4a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Cliff.fbx using Guid(12783825d19a606449c1d81b822fb4a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e3c8649c4aef302385ac20f2d5631071') in 0.005984625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae1f13568e1574fc1581890ae91589cf DependenciesID=709df89f4abac46bb9bb3bb00628cd85 StaticDependenciesID=bfce07e1abca5b05ed4c425af23cb69f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000138 seconds.
+  path: Assets/AudioClips/ShellExplosion.wav
+  importAddress: Guid(3a77defcde1caaa40b6f7502547e0c4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AudioClips/ShellExplosion.wav using Guid(3a77defcde1caaa40b6f7502547e0c4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9e74d857b97b81a05e96dba2ff58adf1') in 0.007252958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=faf45409ddc647a910557ea7595052b5 DependenciesID=413040683efcbbb578f4b0933b5dbbe0 StaticDependenciesID=3ee973189a64e8c5e0cc758fa9b24ef5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000120 seconds.
+  path: Assets/Materials/TankColour.mat
+  importAddress: Guid(12c120f2400576c4f97a98bcca5529bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/TankColour.mat using Guid(12c120f2400576c4f97a98bcca5529bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3ae9b52b07913386a9980fcf75edef24') in 0.003171875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8766266a9f856508426d4b9a27bb6cf DependenciesID=f0f48fd05c6f76636364ab93ca9824f9 StaticDependenciesID=9ffab34481335624f1f2939d41a51b84 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/Scripts/Shell/ShellExplosion.cs
+  importAddress: Guid(4a77fdcebbe85f14ab98dfad5da07c20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Shell/ShellExplosion.cs using Guid(4a77fdcebbe85f14ab98dfad5da07c20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f24d74a3b185f84bb002cf62d29ce91e') in 0.001676791 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4892569ca0dc6473e22429a42b53ca1b DependenciesID=925872d210dd69b6d7c6fe591d13c7cb StaticDependenciesID=6969dac5955c301e1ce751b02380a82b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Models/Dunes01.fbx
+  importAddress: Guid(1b0f8caf6ec3ed644bf9751040d84dcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Dunes01.fbx using Guid(1b0f8caf6ec3ed644bf9751040d84dcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c18da4f76b8b95d086d192efa168053d') in 0.090450916 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=814bff40bea95e7761acd0d51a1ae610 DependenciesID=ad560b7da2a4e304d214a9e3c03d1731 StaticDependenciesID=cf08ec3bc05dedb3ae47e28d99eff637 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/_Complete-Game.unity
+  importAddress: Guid(37961ba4d27bd46428d20c2ffe403dc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Complete-Game.unity using Guid(37961ba4d27bd46428d20c2ffe403dc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '86a5ba30d4546261d2def5f9f88625a5') in 0.003400917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f062a234e8122ee487f83b60a85eac39 DependenciesID=92466742f29dfe79e018847be9e49ae9 StaticDependenciesID=d0c7330cd770ceb6287e200ab45ef6a8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Scripts/Camera/CameraControl.cs
+  importAddress: Guid(c54e3c1f18f8cbb49b10f5e2dc8a1865) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Camera/CameraControl.cs using Guid(c54e3c1f18f8cbb49b10f5e2dc8a1865) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8bf498e15c85a65f75e2d36c66f62fce') in 0.00110125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc7f5aa7ebd7135d9abbd58c122209de DependenciesID=cd030f1654da2d4d7c73834e60e5456c StaticDependenciesID=3f32d2e1010a7a26308212fc05647ecf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/Scenes/Main.unity
+  importAddress: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '88a1c4b80b0f87d11e32f639793d71f0') in 0.002480042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de168b0f5f5783d5e1bbb58ba81a410b DependenciesID=4a67781c60b179d863851aace461c138 StaticDependenciesID=9d43a8752289382dc4d83dbf3e2aa82e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/AudioClips/ShotCharging.wav
+  importAddress: Guid(c17f124fcdc0f5446a72f793898bd74b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AudioClips/ShotCharging.wav using Guid(c17f124fcdc0f5446a72f793898bd74b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'edaaea9ffcc1bafc0b0a0e5b3e22f4a0') in 0.007945375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27eaa6631bc792610ecfd285e3192532 DependenciesID=98d10782a25e4cc927dc61a6d0efe911 StaticDependenciesID=9a800578b4ab812b2bcb6baea6f9b992 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/AudioClips/ShotFiring.wav
+  importAddress: Guid(672a9941361ad494a99fba36759eca80) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AudioClips/ShotFiring.wav using Guid(672a9941361ad494a99fba36759eca80) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9a020c1d700e6400985beaa99d74276d') in 0.006100791 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=71cdb93c0f5f644318faefea48098abf DependenciesID=22e0afbb4a0f895c96c98fbe098b9550 StaticDependenciesID=67b405d88e99ba0bfeaad2c12e31166e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Models/Cactus.fbx
+  importAddress: Guid(00b5a8045a3c3914bb0dfdf2d62f05c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Cactus.fbx using Guid(00b5a8045a3c3914bb0dfdf2d62f05c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ea68437f023f8f2d6959e42ac8d4978e') in 0.00485175 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48193656c56956ea0b1d8080986d9600 DependenciesID=cae5ca51cf0fd04b8e1f0d60068f19e4 StaticDependenciesID=aaf529a9b91540f5431295f33636aeaf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/_Completed-Assets/Animators/CompletePumpjack.controller
+  importAddress: Guid(92ebf232461ebc342884766124202572) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Completed-Assets/Animators/CompletePumpjack.controller using Guid(92ebf232461ebc342884766124202572) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bed0be407161c3ef138df6a4284899e6') in 0.001358958 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=06f4bb52b7481d554f72bf8c830ce02e DependenciesID=db82b7e7b1e21fa84788eefbd50e10cc StaticDependenciesID=c386a6ed0f9dc41a96d9453e2a256dc9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/_Completed-Assets/Prefabs/CompletePumpJack.prefab
+  importAddress: Guid(b42de3640c54277468750ca555af9b52) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Completed-Assets/Prefabs/CompletePumpJack.prefab using Guid(b42de3640c54277468750ca555af9b52) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd7ccc35a1341a8248d064eb4774e1229') in 0.002756208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=475b047ab96eaf1c705382aabcd8d9f2 DependenciesID=6d3527e410eec33aa67469742d5508db StaticDependenciesID=80be029cd595345a96329634c461e6f4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Scenes/Main/ReflectionProbe-0.exr
+  importAddress: Guid(0808c04225fff4a45a688813102e1fb5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/Main/ReflectionProbe-0.exr using Guid(0808c04225fff4a45a688813102e1fb5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8fd227554dd670f0ed1bf5f88b8bde00') in 0.01724575 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=952c5480bf93d0f269d8c2652b930f2f DependenciesID=a1371d775dd5ab925387655af6b873d7 StaticDependenciesID=0d43cea394b3c39f205f8e5fc9c7625f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/TutorialInfo/Layout.wlt
+  importAddress: Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TutorialInfo/Layout.wlt using Guid(eabc9546105bf4accac1fd62a63e88e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '310709581bbc392ba9e61de1f44105a9') in 0.001012291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b78c43924048f22d144187d5bdda39f6 DependenciesID=99d209a03cc4767570dbb872f61b489f StaticDependenciesID=aa0f53e3710884a6e1003d6f87876b3b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/Scripts/UI/UIDirectionControl.cs
+  importAddress: Guid(88aed18ae5498b84bb8411ee4db7802f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/UI/UIDirectionControl.cs using Guid(88aed18ae5498b84bb8411ee4db7802f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd585d8c87f698b9c813f9172632f9740') in 0.0009285 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6617c1a1af42cd18f46e5c027d1875d DependenciesID=011a8aefc7a9afe3ff14e1606edd14b8 StaticDependenciesID=7b57f3c46f5ea8ddc9205c03c104dfd2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/Scripts/Tank/TankShooting.cs
+  importAddress: Guid(06b38fa3f5188f6419ab17bc1669c18c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Tank/TankShooting.cs using Guid(06b38fa3f5188f6419ab17bc1669c18c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd99cff155d27425eea03a2d43d32e285') in 0.000976792 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7abfb8f162226df55685f6d22ed2e407 DependenciesID=d9ad0e2d0a4783b980c80841b49ae775 StaticDependenciesID=c77b500d5256235287f6b608865c97fa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000126 seconds.
+  path: Assets/Materials/BuildingMetal.mat
+  importAddress: Guid(e7df269b1d6121e4787b2f27aab18dbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/BuildingMetal.mat using Guid(e7df269b1d6121e4787b2f27aab18dbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '52a7abe3922a54079aef9db3003a6b95') in 0.00161275 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b3aa26ddbf62f9c4bd9810c6cefe2824 DependenciesID=bb3112900b81075e70826db51d285ff2 StaticDependenciesID=0830c03e893a25f8fe2d6d3537712400 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/Prefabs/TankExplosion.prefab
+  importAddress: Guid(ee49a9a8678ecf8468eb488e1ac8d42b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/TankExplosion.prefab using Guid(ee49a9a8678ecf8468eb488e1ac8d42b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '28c795569eede77ef4091df81508ded6') in 0.049705917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78240f11358e7cc94fef0e9d630d6e73 DependenciesID=f0901fb99148b7b922666fcfb1f80772 StaticDependenciesID=1cde6b1d61499e2356050d8a3bfa9089 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Models/Terrain.fbx
+  importAddress: Guid(126dbcddb53386c4f969fdf0c555e822) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Terrain.fbx using Guid(126dbcddb53386c4f969fdf0c555e822) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bb3115ae7b71bedba0f0532ec1e3d55c') in 0.005302375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d03478b7fe1bdf1efbd95e70d8ab695 DependenciesID=c3173579016ca9f0a9b9aa5c285f364a StaticDependenciesID=62a837b878fd33cafb520d6e104aa66d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000291 seconds.
+  path: Assets/Models/Column02.FBX
+  importAddress: Guid(74d835b756ff5654f8060c76cbcb4e19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Column02.FBX using Guid(74d835b756ff5654f8060c76cbcb4e19) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1998e5b40e8ff3744b3081f1429ed9e5') in 0.005456542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=68cb8632b82b6773262d73fc2c8045b4 DependenciesID=91d8e3bd797c14d35cbd3e5a6d5c1df2 StaticDependenciesID=a2e6f843f135bea6370d5e0d5ccd6da7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000154 seconds.
+  path: Assets/Models/PumpJack.fbx
+  importAddress: Guid(d7962f90116a5c94d9a7a2b2e4fbc1b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/PumpJack.fbx using Guid(d7962f90116a5c94d9a7a2b2e4fbc1b2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f1bde795f3cc97e473305998bc302b6c') in 0.009975666 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f170653c1d0e8c58678c923c4cce8938 DependenciesID=22028b2c6afffe607655ffa382aa4e48 StaticDependenciesID=415f1e573290eab6b6ca684165af0659 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/TutorialInfo/Icons/Tanks.png
+  importAddress: Guid(c2ba67de6ba421d448a8711b1c45413e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TutorialInfo/Icons/Tanks.png using Guid(c2ba67de6ba421d448a8711b1c45413e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bb5aa9343b124c3b0edacf93031a748e') in 0.016396 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46208d584a4e0ec6cdf08027b4e4fb6d DependenciesID=2f4e26a14d61a7e68ccdf0a37580b58a StaticDependenciesID=a6c26055d9b961f5a5e311f729b755d5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/Materials/TankGrey.mat
+  importAddress: Guid(c4c5f95d06932564c8672b4bafeb1b28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/TankGrey.mat using Guid(c4c5f95d06932564c8672b4bafeb1b28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f3034d20716fcb2e0eefb7b0f8d31ab4') in 0.002080959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e59d98040e7d62380652b85c06c3f7ad DependenciesID=3cf6a181dd33185324321149550427ba StaticDependenciesID=4f89758bc7af786893ef7ba5565786a6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/_Completed-Assets/AudioMixers/CompleteMainMix.mixer
+  importAddress: Guid(86a7353f2579d476fbaa7f161c2e5d00) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Completed-Assets/AudioMixers/CompleteMainMix.mixer using Guid(86a7353f2579d476fbaa7f161c2e5d00) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a7c6d867b6b08875ff423f30d772fb11') in 0.003026834 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=948015155804c3341bc07ea64b4c6f99 DependenciesID=aa197dcda51e193fc2aaefc627fc27d2 StaticDependenciesID=0362b06ebca47bc2d32c77a784778474 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Prefabs/LevelArt.prefab
+  importAddress: Guid(1cd1bdb2203012a40ab12a0d2fd7aa88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/LevelArt.prefab using Guid(1cd1bdb2203012a40ab12a0d2fd7aa88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a55f1d65a2948512088ec44407e5fce7') in 0.008350375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1b353b55df18f16ee7034a40e22b7d1 DependenciesID=b45e1faff67de4d03b09530b89d344d1 StaticDependenciesID=d0ee8f27133f2c92c46a9f764dc3418a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 661
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Readme.asset
+  importAddress: Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Readme.asset using Guid(83c2ed844a8c74b779a4c823d16594b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd9bf3555c959409e4f3ef9a94e8a9022') in 0.010622417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ffeea1c3d70a50f9a88217e9149931b DependenciesID=962016f92bee2d3911adc25e3fa91b0b StaticDependenciesID=838885bd803997471b96f059d1900dd7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/AudioClips/BackgroundMusic.wav
+  importAddress: Guid(8ce5d020a687c314891341b4126d1de2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/AudioClips/BackgroundMusic.wav using Guid(8ce5d020a687c314891341b4126d1de2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7ef8c464ba7c775c32e86975942c03e8') in 0.140771042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=359852ce3bb14c8193654e93212249c3 DependenciesID=8736d007d6ce272a3c7ea9b2f23eba3d StaticDependenciesID=240affcb97c078d0f6e263b3dd907d8e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/Fonts/Bowlby_One/FontLicense.txt
+  importAddress: Guid(327f44d86230f28468dc6a953ee98fa5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Fonts/Bowlby_One/FontLicense.txt using Guid(327f44d86230f28468dc6a953ee98fa5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b18d415952bfd88b63db72d09f387b67') in 0.001632125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8b80aadc0823df8ae6fbd69e8009f0c DependenciesID=bbb5d4ea7a75c832ff87ff0079e4170a StaticDependenciesID=72217c4138d5d37d62f989fca322898c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000120 seconds.
+  path: Assets/_Completed-Assets/Prefabs/CompleteDustTrail.prefab
+  importAddress: Guid(daceba43be89eb146a3ed6af99b08c29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Completed-Assets/Prefabs/CompleteDustTrail.prefab using Guid(daceba43be89eb146a3ed6af99b08c29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ee0722734307206b10ca7e750ee29cd3') in 0.013501083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d69b80974f71dd8bf6198a47076eae0 DependenciesID=5f6552c96c99cf8fadd10eb2cf847968 StaticDependenciesID=615febb98bb946c57efd042b0d7fc0e4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/Materials/Gold.mat
+  importAddress: Guid(6221f2fbc7212d94cb9c069ee262d824) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/Gold.mat using Guid(6221f2fbc7212d94cb9c069ee262d824) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3519645cba82f38da06151c35d81b8c1') in 0.001764875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2847d5e531550e496e80b899ffbd0142 DependenciesID=d573110877509a424876e8defb18f502 StaticDependenciesID=2c63a8e9e480fac3582d59470b20b9f5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/Materials/Grey.mat
+  importAddress: Guid(db9ceca9e86a2724aaa5c3df2991dba7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/Grey.mat using Guid(db9ceca9e86a2724aaa5c3df2991dba7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '735e8e1df6ae71566c906f8c16e220f8') in 0.001907167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=10b1bf9523806940039c0d94903f99b0 DependenciesID=52a60ca519bafaea86c6ce8e0ec7e808 StaticDependenciesID=93b1e6ce601eac3a5b507b5370522f97 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000160 seconds.
+  path: Assets/Models/Refinery.fbx
+  importAddress: Guid(6e4d8dfe03882c54380948659f725233) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Refinery.fbx using Guid(6e4d8dfe03882c54380948659f725233) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a007c40168a8741d4fd4e2c3485d2133') in 0.005829584 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e83625304fee8459825d3f532ac939b4 DependenciesID=9368b4c4ab6c6fc8d5858a8721171074 StaticDependenciesID=c7f21fbf3f8a15a57a6f2a169142a239 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Models/Rocks01.fbx
+  importAddress: Guid(2964d4e5af87e5245bdd71b73e9b92f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Rocks01.fbx using Guid(2964d4e5af87e5245bdd71b73e9b92f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6e3befe3408b11f79bd879986e82a5fc') in 0.004237042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28dc10d5584c3eafcf90ab230ffe4afb DependenciesID=a97797d86b23c2b838e6b82b1e3df99b StaticDependenciesID=cc9543b619210502f1a5c5ab240dc673 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/Models/Rocks02.fbx
+  importAddress: Guid(8f90bdc8aeb4bad4db0cb091100a44f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Rocks02.fbx using Guid(8f90bdc8aeb4bad4db0cb091100a44f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '84f8994365ef3d4425464b8e58169f22') in 0.004003791 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d28968229435ebab718464c934a8d071 DependenciesID=18f61f30dd13c0472df8848d198cb742 StaticDependenciesID=f054ea5cd57f72a3060ac6296c2ef622 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/Models/Cow.fbx
+  importAddress: Guid(961487dad48770a4d867fcbcca1e5950) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Cow.fbx using Guid(961487dad48770a4d867fcbcca1e5950) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4570eb4b16f4b6bf1ec741350e8d6b35') in 0.004051583 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61b5b2cf50b62fdf18a76d611147be11 DependenciesID=ee99f42dc6579a0b1d7ab898dfbd8a39 StaticDependenciesID=bdb112f1ec19955b7b1ebc401e4b2e57 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Models/OilStorage.fbx
+  importAddress: Guid(e307cb54b57a59342868ad47d1ed0c30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/OilStorage.fbx using Guid(e307cb54b57a59342868ad47d1ed0c30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7d3cc67b7cf3662bc73fe30ab80c6105') in 0.005224625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb4767b565e77c58c4ef709bc689688b DependenciesID=4d14818c4dc2ac6de49c4584c3aa27af StaticDependenciesID=a5268d595ea7072050d5b7a1338adb43 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Materials/OilDrums.mat
+  importAddress: Guid(b3a1f2f69b4c3a84cba5446e31e87c20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/OilDrums.mat using Guid(b3a1f2f69b4c3a84cba5446e31e87c20) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec8587532deccf907e6198b0b157bb0d') in 0.002319375 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9881ad8cf3f9a4c2ad96c4a94c85446b DependenciesID=aa1547a49b36b9cd9368ad7b6ae82906 StaticDependenciesID=900f514918a1e610faf3f552ecf8cf66 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000125 seconds.
+  path: Assets/Scripts/Tank/TankHealth.cs
+  importAddress: Guid(8326b9dca06e5bc4885942c9371f51f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Tank/TankHealth.cs using Guid(8326b9dca06e5bc4885942c9371f51f1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd04e476d448bdf4e9f5c9b648f67ac33') in 0.000960959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9bc83817febb57ddce016d586ec1e4ec DependenciesID=cd95078f8642c6e9dfdfbc0088333d51 StaticDependenciesID=bea52539264150fb4b8b753c54e1afbf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000145 seconds.
+  path: Assets/Scripts/Managers/GameManager.cs
+  importAddress: Guid(18e521b6f8588c44f9e68c769421eb47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Managers/GameManager.cs using Guid(18e521b6f8588c44f9e68c769421eb47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1a494158056484bc81f40ed14841d233') in 0.000855709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3abed3f9dcce232e894159ce08df5083 DependenciesID=b225de4662d98cee05d7cff9ee216c87 StaticDependenciesID=bdd6a30c9691bf0658e1d1689b222e14 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Materials/BuildingGrey.mat
+  importAddress: Guid(87d2e70ca18454e4f855f8d99afb32e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/BuildingGrey.mat using Guid(87d2e70ca18454e4f855f8d99afb32e3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8e41418687a2583875b3a56d29724a43') in 0.001393291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26e3ce4e9b5767b35ef9e8755f08d296 DependenciesID=6bdb197fac1ec81ae54ab358ef0e8209 StaticDependenciesID=6795e9da19cff56ccc7a709159087721 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000123 seconds.
+  path: Assets/_Completed-Assets/Scripts/Managers/TankManager.cs
+  importAddress: Guid(edb8cdb8b19a50648b1ef1fb26a74db4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Completed-Assets/Scripts/Managers/TankManager.cs using Guid(edb8cdb8b19a50648b1ef1fb26a74db4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7a59a8b56a9c7195ee41e8d7ee99cc29') in 0.000924666 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4aff4ab3770270f84fd4a4123fb10f1b DependenciesID=88dbdcdb65ae490cafe59181ef652965 StaticDependenciesID=a918bac5b602149f8024edb20f54749d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Models/Crater01.fbx
+  importAddress: Guid(aef18f364fed1a64ba495d15dcee610d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Crater01.fbx using Guid(aef18f364fed1a64ba495d15dcee610d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5cae63b78ec9e8e080ffb3551d12b050') in 0.005952459 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=807b95943317b4fa659f29df7a33046e DependenciesID=82cda8279a1403ec2536a4e041d39b7b StaticDependenciesID=b3158b59edde304dbeb1882fe1664561 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/_Completed-Assets/Prefabs/CompleteShell.prefab
+  importAddress: Guid(008ecb1b70bec724fa2cd34255b0d8f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/_Completed-Assets/Prefabs/CompleteShell.prefab using Guid(008ecb1b70bec724fa2cd34255b0d8f8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '037611e4b2219fcf442bc310cfd1d861') in 0.018315083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21b2a231380363e95d452dbbfe0fa4c3 DependenciesID=f1b070e9fde72b4baf31d3f950839412 StaticDependenciesID=9064b6c4921dd92f0e69540f7fe988b8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 25
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Materials/Blue.mat
+  importAddress: Guid(ff21ff0ea9b18924bb1fdfbb0e58f5cb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/Blue.mat using Guid(ff21ff0ea9b18924bb1fdfbb0e58f5cb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c5f1961a90eb53a34670f2b365cbec75') in 0.00292075 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a084d180a8c54b31ea0cee648ac7349 DependenciesID=57099228f4e40688129f0bbd4c2bb70b StaticDependenciesID=06033463468bcad459c1213dc0cd2de5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/Materials/Dust.mat
+  importAddress: Guid(424be3af6ad117140887d3e652a89d24) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Materials/Dust.mat using Guid(424be3af6ad117140887d3e652a89d24) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '416bd51bd750a1477f5dc5c2a0076f18') in 0.369846167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dad6e178d6473a3dc85d625552f006a7 DependenciesID=62aa1a0a5c83d9c67dfa269342760db1 StaticDependenciesID=678371dbfa0bab93102f76528445bddc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Models/Dunes02.fbx
+  importAddress: Guid(38b4fea28f58d3641980a70a5188e750) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Models/Dunes02.fbx using Guid(38b4fea28f58d3641980a70a5188e750) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '24c6a90b4b9b4dc3b4b9b65999717682') in 0.004534 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=64ed99fe2787a9a3f601a9c3960d1fa0 DependenciesID=63a59933a6370c8d9f890eaf9546df79 StaticDependenciesID=18ccdaa253af5d77ee47b96920d0f1fd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 967.795623 seconds.
+  path: Assets/Scripts/Camera
+  importAddress: Guid(7a43051ea413c884fb05edbbb60d7cc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Camera using Guid(7a43051ea413c884fb05edbbb60d7cc3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6027fb0a7be460f79ea0dde9549814b4') in 0.066826542 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=782cedf414e7e31f1efe57de4129d660 DependenciesID=82601bfd6f400380847058652ab58a46 StaticDependenciesID=3e636594baa90dec07ca7798952bd359 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.644454 seconds.
+  path: Assets/Scripts/Camera/CameraControl.cs
+  importAddress: Guid(c54e3c1f18f8cbb49b10f5e2dc8a1865) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Camera/CameraControl.cs using Guid(c54e3c1f18f8cbb49b10f5e2dc8a1865) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd98b639eaecf2354357b557b5ae38f32') in 0.002597125 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3256040ba32a1a967eb60d6781d03bd DependenciesID=76bcf216d6342cc9b0a081899dd5051b StaticDependenciesID=4c4a23f9cc75e0f54479af3facad3d08 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
